@@ -1,8 +1,9 @@
-package com.codingshuttle.projects.lovable_clone.llm;
+package io.suraj.projects.lovable.llm;
 
-import com.codingshuttle.projects.lovable_clone.entity.ChatEvent;
-import com.codingshuttle.projects.lovable_clone.entity.ChatMessage;
-import com.codingshuttle.projects.lovable_clone.enums.ChatEventType;
+
+import io.suraj.projects.lovable.entity.ChatEvent;
+import io.suraj.projects.lovable.entity.ChatMessage;
+import io.suraj.projects.lovable.entity.enums.ChatEventType;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 

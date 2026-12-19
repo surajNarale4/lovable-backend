@@ -58,7 +58,7 @@ public class FilePathAdvisor implements StreamAdvisor {
         SystemMessage systemMessage = new SystemMessage(newSystemPrompt);
         messages.add(systemMessage);
 
-        for(Message message : messages){
+        for(Message message : oldPrompt.getInstructions()){
 
             if(!(message instanceof SystemMessage)){
                 messages.add(message);

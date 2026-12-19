@@ -56,7 +56,7 @@ public class ProjectFileServiceImpl implements ProjectFileService {
                 InputStream is = minioClient.getObject(
                         GetObjectArgs.builder()
                                 .bucket(BUCKET_NAME)
-                                .object(objectName)
+                                .object(projectId + "/"+ TEMPLATE_FOLDER+"/"+objectName)
                                 .build())) {
 
             String content = new String(is.readAllBytes(), StandardCharsets.UTF_8);

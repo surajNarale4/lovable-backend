@@ -1,7 +1,8 @@
-package com.codingshuttle.projects.lovable_clone.repository;
+package io.suraj.projects.lovable.repository;
 
-import com.codingshuttle.projects.lovable_clone.entity.ChatMessage;
-import com.codingshuttle.projects.lovable_clone.entity.ChatSession;
+
+import io.suraj.projects.lovable.entity.ChatMessage;
+import io.suraj.projects.lovable.entity.ChatSession;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 

@@ -3,6 +3,7 @@ package io.suraj.projects.lovable.entity;
 import io.suraj.projects.lovable.entity.enums.MessageRole;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.NoArgsConstructor;
 import org.hibernate.annotations.CreationTimestamp;
 import org.mapstruct.EnumMapping;
@@ -14,7 +15,7 @@ import java.util.List;
 @Entity
 @AllArgsConstructor
 @NoArgsConstructor
-
+@Builder
 public class ChatMessage {
 
     @Id

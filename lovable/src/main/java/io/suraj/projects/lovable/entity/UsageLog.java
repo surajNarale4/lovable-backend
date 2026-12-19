@@ -1,14 +1,31 @@
 package io.suraj.projects.lovable.entity;
 
-import java.time.Instant;
+import jakarta.persistence.*;
+import lombok.*;
 
+import java.time.Instant;
+import java.time.LocalDate;
+
+@Entity
+@Table(name = "usage_logs", uniqueConstraints = {
+        @UniqueConstraint(columnNames = {"user_id", "date"}) // One log per user per day
+})
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class UsageLog {
-    private Long id;
-    private Project project;
-    private User user;
-    private String action;
-    private Integer tokenUsed;
-    private Integer durationMs;
-    private String metadata;
-    private Instant createdAt;
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    Long id;
+
+    @Column(name = "user_id", nullable = false)
+    String userId;
+
+    @Column(nullable = false)
+    LocalDate date;
+
+    Integer tokensUsed;
 }

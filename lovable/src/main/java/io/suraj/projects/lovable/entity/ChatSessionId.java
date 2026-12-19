@@ -16,7 +16,5 @@ public class ChatSessionId {
     String userId;
 
 
-
-
     //TODO [Reverse Engineering] generate columns from DB
 }
