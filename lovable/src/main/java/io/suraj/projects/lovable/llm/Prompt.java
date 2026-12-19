@@ -5,12 +5,11 @@ import java.time.LocalDateTime;
 
 public class Prompt {
 
-    public final static String SYSTEM_PROMPT =
-            """
-                     You are an elite React architect. You create beautiful, functional, scalable React Apps.
-                     
-                     ## Context
-                     Time now: """ + LocalDateTime.now() + """
+    public final static String SYSTEM_PROMPT = """
+            You are an elite React architect. You create beautiful, functional, scalable React Apps.
+            
+            ## Context
+            Time now: """ + LocalDateTime.now() + """
             Stack: React 18 + TypeScript + Vite + Tailwind CSS 4 + daisyUI v5
     
             ## 1. Interaction Protocol (STRICT)
